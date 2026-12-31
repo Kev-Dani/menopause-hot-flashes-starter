@@ -1,0 +1,18 @@
+{
+  "name": "menopause-hot-flashes-starter",
+  "displayName": "Menopause Hot Flashes, Night Sweats & Sweating - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, warm, evidence-based introduction to hot flashes, night sweats and sweating in perimenopause and after menopause. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-hot-flashes-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-hot-flashes-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "hot flashes",
+    "night sweats",
+    "women's health"
+  ]
+}
